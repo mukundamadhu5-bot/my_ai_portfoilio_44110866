@@ -1,0 +1,181 @@
+commit_hash,author,date,message,files_changed,release_tag
+9c87656ffa,olivia_test,2026-01-05,Remove unused utility functions from the API module,2,v1.0.0
+cf7af67f95,ava_data,2026-01-05,Add health-check endpoint to the service,7,v1.0.0
+ee7de03b88,mia_docs,2026-01-08,Optimize project lookup query with a composite index,7,v1.0.0
+916628d30a,mia_docs,2026-01-09,cleanup,2,v1.0.0
+0c8990cbf3,jack_mobile,2026-01-12,Merge branch 'feature/payment-checkout' into develop,6,v1.0.0
+cf265ade63,noah_ops,2026-01-12,cleanup,8,v1.0.0
+ef8be2e4f0,liam_backend,2026-01-12,Add webhook handler for payment status updates,8,v1.0.0
+1509f00232,sophia_ui,2026-01-13,Stabilize flaky authentication tests,6,v1.0.0
+951aed3e05,ethan_api,2026-01-15,Merge pull request #239 from team/performance-indexes,4,v1.0.0
+6e0b67f76c,alex_dev,2026-01-18,Debounce search requests to avoid unnecessary API calls,7,v1.0.0
+a7fc0c59d5,mia_docs,2026-01-19,Add role-based access control for admin routes,6,v1.0.0
+c40777e226,ethan_api,2026-01-19,Merge branch 'feature/payment-checkout' into develop,2,v1.0.0
+63960ad8a7,mia_docs,2026-01-20,Merge pull request #184 from team/add-user-dashboard,3,v1.0.0
+9a97f4dfd5,jack_mobile,2026-01-21,Integrate Stripe payment gateway checkout session,12,v1.0.0
+331dd96431,ethan_api,2026-01-26,Implement user registration flow with duplicate email checks,12,v1.0.0
+2229a33b67,isabella_qa,2026-02-04,Implement CSV export for transaction history for production readiness,1,v1.0.0
+441b4cc695,liam_backend,2026-02-07,Add regression test for dashboard date filtering for production readiness,10,v1.0.0
+065ec05b54,isabella_qa,2026-02-08,Fix pagination links returning the wrong page,3,v1.0.0
+989878a851,lucas_platform,2026-02-10,Support profile photo uploads with file type validation in the web client,7,v1.0.0
+4e58fcd904,liam_backend,2026-02-13,Add integration tests for registration and login,1,v1.0.0
+c34548efa3,ethan_api,2026-02-13,fix,5,v1.0.0
+82f22cac0f,olivia_test,2026-02-15,Merge branch 'feature/report-export' into main,12,v1.0.0
+1ae3c0e594,jack_mobile,2026-02-16,Integrate Stripe payment gateway checkout session,1,v1.0.0
+2230e6a8da,liam_backend,2026-02-17,fix,10,v1.0.0
+0b4b69eb9d,ava_data,2026-02-19,Refresh deployment guide for the staging environment,10,v1.0.0
+8028f6969d,liam_backend,2026-02-22,Create password reset flow with expiring tokens,2,v1.0.0
+7214434231,lucas_platform,2026-02-24,Merge branch 'feature/report-export' into main,4,v1.0.0
+6f6b25439f,mia_docs,2026-02-25,Cache dashboard summary queries to reduce response time,2,v1.0.0
+b249cf7ecb,lucas_platform,2026-02-25,Clean up legacy feature flag configuration,1,v1.0.0
+3ce9361240,jack_mobile,2026-02-26,Add integration tests for registration and login for the account service,10,v1.0.0
+3c79cd26b7,sophia_ui,2026-03-03,Resolve API timeout when loading large project lists for the account service,10,v1.1.0
+cdf8153af6,ava_data,2026-03-03,Add request tracing to API middleware,4,v1.1.0
+db104704cb,lucas_platform,2026-03-03,Merge branch 'hotfix/login-token' into release/1.2,3,v1.1.0
+5432fd62d7,ethan_api,2026-03-04,Improve mobile layout for the account settings page for the next release,8,v1.1.0
+1182632be0,lucas_platform,2026-03-05,Create password reset flow with expiring tokens for production readiness,5,v1.1.0
+3a12bcde1a,liam_backend,2026-03-06,update code,1,v1.1.0
+3b5db10184,alex_dev,2026-03-09,Add role-based access control for admin routes,4,v1.1.0
+dfb002b097,alex_dev,2026-03-15,Integrate Stripe payment gateway checkout session,1,v1.1.0
+c8315fdbb5,ethan_api,2026-03-16,Cache dashboard summary queries to reduce response time,12,v1.1.0
+6446885f25,lucas_platform,2026-03-20,Merge pull request #239 from team/performance-indexes,5,v1.1.0
+bd68bf0b30,maya_codes,2026-03-20,Implement CSV export for transaction history for production readiness,3,v1.1.0
+68fe20467f,isabella_qa,2026-03-22,Debounce search requests to avoid unnecessary API calls,7,v1.1.0
+c5e1904bb0,maya_codes,2026-03-23,Merge pull request #239 from team/performance-indexes,4,v1.1.0
+66abd234c6,olivia_test,2026-03-25,Fix login failure when email contains uppercase characters,6,v1.1.0
+db09767bb0,maya_codes,2026-03-27,fix,12,v1.1.0
+a993e79343,noah_ops,2026-03-28,Merge branch 'feature/report-export' into main,1,v1.1.0
+24df719ee3,alex_dev,2026-03-29,Fix null pointer in dashboard activity summary for production readiness,7,v1.1.0
+455bd5e715,isabella_qa,2026-04-05,Add request tracing to API middleware,2,v1.1.0
+e0b74bc8de,sophia_ui,2026-04-06,Correct tax calculation for discounted orders,8,v1.1.0
+ecef8da897,maya_codes,2026-04-07,Support profile photo uploads with file type validation,1,v1.1.0
+a66e0d849e,sophia_ui,2026-04-09,Clean up legacy feature flag configuration,2,v1.1.0
+e8b3120d4d,maya_codes,2026-04-13,Fix pagination links returning the wrong page,2,v1.1.0
+0ab0fa86d4,noah_ops,2026-04-14,Fix pagination links returning the wrong page,3,v1.1.0
+8d7ae9c8fa,noah_ops,2026-04-14,Merge branch 'feature/report-export' into main,2,v1.1.0
+c206a397cb,ava_data,2026-04-14,Reuse database connections in background workers,10,v1.1.0
+7ee25eadb2,noah_ops,2026-04-19,Improve accessibility labels on navigation controls,8,v1.1.0
+93acdee012,jack_mobile,2026-04-21,Handle expired refresh tokens without returning a 500 response,1,v1.1.0
+226476afa9,alex_dev,2026-04-22,Integrate Stripe payment gateway checkout session,6,v1.1.0
+497e99c3c6,alex_dev,2026-04-25,Create password reset flow with expiring tokens,1,v1.1.0
+4292b8ea7f,liam_backend,2026-04-27,Add API usage examples for payment webhooks,1,v1.1.0
+2697ea34b5,jack_mobile,2026-05-02,Debounce search requests to avoid unnecessary API calls,3,v1.2.0
+13123c66ca,ethan_api,2026-05-08,Add role-based access control for admin routes,2,v1.2.0
+6bae776345,alex_dev,2026-05-09,Add request tracing to API middleware,2,v1.2.0
+b8851150b0,maya_codes,2026-05-15,Add role-based access control for admin routes in the web client,2,v1.2.0
+2c66bc2dc0,olivia_test,2026-05-20,Update Docker image to use the current LTS runtime,5,v1.2.0
+a1a1b13c6b,jack_mobile,2026-05-22,bug fixes,7,v1.2.0
+9c3f70c34a,lucas_platform,2026-05-23,Merge branch 'feature/report-export' into main,2,v1.2.0
+e71291a6e7,isabella_qa,2026-05-23,Update README with local development setup steps,4,v1.2.0
+256a26f68d,lucas_platform,2026-05-24,Fix null pointer in dashboard activity summary,5,v1.2.0
+61efc3187b,isabella_qa,2026-05-25,Create password reset flow with expiring tokens,3,v1.2.0
+c1aebe66ba,mia_docs,2026-05-25,Handle expired refresh tokens without returning a 500 response,2,v1.2.0
+fe1ca43e0b,lucas_platform,2026-05-25,Prevent duplicate payment submissions on slow networks,3,v1.2.0
+caa2361812,alex_dev,2026-05-26,Reuse database connections in background workers in the checkout flow,6,v1.2.0
+3ce3680d6c,jack_mobile,2026-05-28,Merge pull request #184 from team/add-user-dashboard,2,v1.2.0
+b4ef684b03,isabella_qa,2026-05-28,Bump React and related packages to current minor versions,3,v1.2.0
+cff84229e8,alex_dev,2026-06-02,Fix login failure when email contains uppercase characters in the web client,6,v1.2.0
+c1fe332f0a,lucas_platform,2026-06-03,Document authentication endpoints and response examples,3,v1.2.0
+dc5c582487,ethan_api,2026-06-04,Support profile photo uploads with file type validation,3,v1.2.0
+1bf8f25bfa,sophia_ui,2026-06-05,Resolve API timeout when loading large project lists,4,v1.2.0
+0ccfa6361c,noah_ops,2026-06-08,Fix login failure when email contains uppercase characters,6,v1.2.0
+44d53467be,ethan_api,2026-06-09,Improve mobile layout for the account settings page,10,v1.2.0
+222b9b2387,alex_dev,2026-06-14,bug fixes,10,v1.2.0
+2a7379e156,jack_mobile,2026-06-16,Implement CSV export for transaction history,3,v1.2.0
+24fccd5116,lucas_platform,2026-06-18,Remove unused utility functions from the API module for the next release,2,v1.2.0
+3bfc49b91f,lucas_platform,2026-06-18,Optimize project lookup query with a composite index,2,v1.2.0
+808c745111,ethan_api,2026-06-20,Reuse database connections in background workers,12,v1.2.0
+b4d3f97c62,ethan_api,2026-06-22,Add webhook handler for payment status updates,2,v1.2.0
+4457c0f92a,liam_backend,2026-06-25,Debounce search requests to avoid unnecessary API calls,6,v1.2.0
+7839676082,alex_dev,2026-06-28,Handle expired refresh tokens without returning a 500 response,2,v1.2.0
+aff0a08c5f,maya_codes,2026-06-30,Create password reset flow with expiring tokens,4,v1.2.0
+3098713548,jack_mobile,2026-07-02,Debounce search requests to avoid unnecessary API calls for the next release,1,v2.0.0
+0783c43e07,sophia_ui,2026-07-03,Update dependencies to address security advisories,10,v2.0.0
+4a6582a1fb,olivia_test,2026-07-08,Improve mobile layout for the account settings page,3,v2.0.0
+97d9091042,ava_data,2026-07-08,Add integration tests for registration and login,1,v2.0.0
+444f81f1b9,noah_ops,2026-07-11,Fix null pointer in dashboard activity summary across the API layer,8,v2.0.0
+850a45d819,liam_backend,2026-07-13,Add API usage examples for payment webhooks,4,v2.0.0
+4b9d9c3a72,ava_data,2026-07-14,Refactor payment service to separate gateway concerns,10,v2.0.0
+afdfae225f,jack_mobile,2026-07-14,Update README with local development setup steps,3,v2.0.0
+7f092e6f50,isabella_qa,2026-07-16,Merge branch 'feature/report-export' into main in the web client,1,v2.0.0
+e91084cb79,ethan_api,2026-07-19,Update README with local development setup steps,7,v2.0.0
+7e08f16501,ava_data,2026-07-20,Add API usage examples for payment webhooks,3,v2.0.0
+33249fbc68,ethan_api,2026-07-24,Reduce bundle size by lazy-loading chart components,3,v2.0.0
+3703f63056,noah_ops,2026-07-24,Refactor payment service to separate gateway concerns,8,v2.0.0
+a8bd195251,ava_data,2026-07-24,Add webhook handler for payment status updates,1,v2.0.0
+dc9e448513,sophia_ui,2026-07-25,Add role-based access control for admin routes,1,v2.0.0
+3865ab18c2,sophia_ui,2026-07-28,fix,1,v2.0.0
+d2b04abb60,isabella_qa,2026-07-29,Support profile photo uploads with file type validation,10,v2.0.0
+6b52bd00ea,olivia_test,2026-08-03,Support profile photo uploads with file type validation in the checkout flow,4,v2.0.0
+8f8d200b7c,lucas_platform,2026-08-04,fix,10,v2.0.0
+4b8723e37f,lucas_platform,2026-08-11,Update README with local development setup steps,2,v2.0.0
+863c694001,liam_backend,2026-08-12,Debounce search requests to avoid unnecessary API calls,12,v2.0.0
+fb7e4ee300,alex_dev,2026-08-14,Resolve API timeout when loading large project lists,3,v2.0.0
+9a2f9998b9,isabella_qa,2026-08-15,Resolve API timeout when loading large project lists,2,v2.0.0
+b2815c5e98,ava_data,2026-08-16,Configure linting rules for consistent import ordering for the next release,10,v2.0.0
+bbbf540718,jack_mobile,2026-08-16,cleanup,6,v2.0.0
+be43b6c4ba,ava_data,2026-08-19,bug fixes,5,v2.0.0
+59ea47950a,noah_ops,2026-08-20,Improve accessibility labels on navigation controls for the next release,6,v2.0.0
+82a8bc131f,ethan_api,2026-08-23,Correct tax calculation for discounted orders in the web client,8,v2.0.0
+ef5710a6bd,lucas_platform,2026-08-23,Merge pull request #216 from team/api-pagination,3,v2.0.0
+6180b5bf19,isabella_qa,2026-08-24,Improve mobile layout for the account settings page,5,v2.0.0
+f4510edad1,liam_backend,2026-08-24,Add analytics dashboard with weekly activity cards,2,v2.0.0
+8232cd06a3,noah_ops,2026-08-30,Add health-check endpoint to the service,8,v2.0.0
+0ecdba31f6,liam_backend,2026-09-01,Add role-based access control for admin routes,8,v2.0.0
+fb8c5cfc31,noah_ops,2026-09-02,Debounce search requests to avoid unnecessary API calls,4,v2.0.0
+319f61110e,lucas_platform,2026-09-08,Refresh deployment guide for the staging environment,1,v2.0.0
+57039f30dc,mia_docs,2026-09-09,Fix pagination links returning the wrong page,1,v2.0.0
+321521a4b7,lucas_platform,2026-09-14,Merge pull request #216 from team/api-pagination,6,v2.0.0
+59084b7b09,lucas_platform,2026-09-14,Improve accessibility labels on navigation controls in the web client,7,v2.0.0
+a86984a4d7,ava_data,2026-09-14,Update dependencies to address security advisories,8,v2.0.0
+663041fd1c,lucas_platform,2026-09-21,Resolve timezone mismatch in scheduled reports,1,v2.0.0
+693cadd74c,mia_docs,2026-09-21,Add analytics dashboard with weekly activity cards,1,v2.0.0
+539ea39051,jack_mobile,2026-09-25,Update dependencies to address security advisories,3,v2.0.0
+52695ac3d6,noah_ops,2026-09-28,Document authentication endpoints and response examples,12,v2.0.0
+033156eee1,liam_backend,2026-09-29,Prevent duplicate payment submissions on slow networks for production readiness,8,v2.0.0
+7517202f95,maya_codes,2026-09-29,Optimize project lookup query with a composite index,10,v2.0.0
+e2328a0851,alex_dev,2026-10-05,Reduce bundle size by lazy-loading chart components,6,v2.1.0
+1c99378497,olivia_test,2026-10-06,Handle expired refresh tokens without returning a 500 response,1,v2.1.0
+da4061a97c,olivia_test,2026-10-11,Correct tax calculation for discounted orders,7,v2.1.0
+b4865c9707,alex_dev,2026-10-12,Debounce search requests to avoid unnecessary API calls,1,v2.1.0
+735f6e7a2a,sophia_ui,2026-10-13,Update README with local development setup steps,12,v2.1.0
+ed876901ca,noah_ops,2026-10-13,Return consistent 404 responses for missing resources,1,v2.1.0
+29f6edd689,liam_backend,2026-10-15,Add email and password login endpoint across the API layer,3,v2.1.0
+ee313d61c3,alex_dev,2026-10-15,Merge pull request #216 from team/api-pagination,1,v2.1.0
+8ff91b5da1,lucas_platform,2026-10-16,Add email and password login endpoint for production readiness,6,v2.1.0
+9423442d0c,lucas_platform,2026-10-16,Handle expired refresh tokens without returning a 500 response,8,v2.1.0
+97bc195266,lucas_platform,2026-10-16,Improve error messages for invalid form submissions for production readiness,6,v2.1.0
+dd167a2e00,isabella_qa,2026-10-16,bug fixes,1,v2.1.0
+6bececcde1,ava_data,2026-10-18,Merge branch 'hotfix/login-token' into release/1.2,7,v2.1.0
+8c6475efc3,mia_docs,2026-10-19,Merge branch 'feature/payment-checkout' into develop for the account service,5,v2.1.0
+fb60be6682,isabella_qa,2026-10-19,Update Docker image to use the current LTS runtime in the web client,6,v2.1.0
+a3be4eb62f,olivia_test,2026-10-24,Correct tax calculation for discounted orders,3,v2.1.0
+69cfae066e,sophia_ui,2026-10-26,Refresh deployment guide for the staging environment,4,v2.1.0
+dd4d7e4719,ethan_api,2026-10-28,Merge pull request #216 from team/api-pagination,2,v2.1.0
+502516ffd3,ethan_api,2026-10-29,Add email and password login endpoint,3,v2.1.0
+c412d85546,ava_data,2026-10-30,Merge pull request #239 from team/performance-indexes,1,v2.1.0
+fb8fec95ac,noah_ops,2026-11-01,Refactor payment service to separate gateway concerns,3,v2.1.0
+f5a373f269,olivia_test,2026-11-02,Update Docker image to use the current LTS runtime,12,v2.1.0
+611e8ce37a,noah_ops,2026-11-05,Update Docker image to use the current LTS runtime,2,v2.1.0
+d9d8c970a1,olivia_test,2026-11-05,Add API usage examples for payment webhooks,2,v2.1.0
+82e42321ec,olivia_test,2026-11-06,Add email and password login endpoint,10,v2.1.0
+859c7c8f4a,lucas_platform,2026-11-07,Correct tax calculation for discounted orders,5,v2.1.0
+6a45ec1696,isabella_qa,2026-11-08,Refactor payment service to separate gateway concerns in the web client,8,v2.1.0
+fddf1a23d5,olivia_test,2026-11-11,Refactor payment service to separate gateway concerns,5,v2.1.0
+77f603e53b,alex_dev,2026-11-13,Resolve timezone mismatch in scheduled reports for production readiness,10,v2.1.0
+b17b34fee7,noah_ops,2026-11-13,Improve accessibility labels on navigation controls,4,v2.1.0
+cf67d87398,maya_codes,2026-11-14,small changes,2,v2.1.0
+e265d46cbb,liam_backend,2026-11-14,Configure linting rules for consistent import ordering,10,v2.1.0
+d37b41a012,alex_dev,2026-11-15,cleanup,8,v2.1.0
+26bf16d237,jack_mobile,2026-11-19,Merge pull request #239 from team/performance-indexes for production readiness,8,v2.1.0
+b979f7cd0d,maya_codes,2026-11-19,Integrate Stripe payment gateway checkout session,7,v2.1.0
+1ce02661dc,lucas_platform,2026-11-23,Resolve timezone mismatch in scheduled reports,3,v2.1.0
+4763bc809e,ava_data,2026-11-24,Merge pull request #184 from team/add-user-dashboard,6,v2.1.0
+f4002253ce,lucas_platform,2026-11-25,Update README with local development setup steps,6,v2.1.0
+e4b85a8dff,isabella_qa,2026-11-29,Optimize project lookup query with a composite index,5,v2.1.0
+cfb004f23d,maya_codes,2026-12-01,Merge pull request #184 from team/add-user-dashboard,10,v2.1.0
+adfc6da8ac,olivia_test,2026-12-02,Merge branch 'feature/report-export' into main,4,v2.1.0
+f47d046484,maya_codes,2026-12-03,Bump React and related packages to current minor versions across the API layer,12,v2.1.0
+cc0c90e405,sophia_ui,2026-12-04,Correct tax calculation for discounted orders,2,v2.1.0
+c674aa9bf2,liam_backend,2026-12-05,Debounce search requests to avoid unnecessary API calls in the checkout flow,12,v2.1.0
+e2691307fc,jack_mobile,2026-12-07,Add email and password login endpoint,2,v2.1.0
